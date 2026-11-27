@@ -1,0 +1,316 @@
+{
+ "updated": "2026-11-26",
+ "note": "Sanitized public snapshot — internal notes stripped",
+ "projects": [
+  {
+   "slug": "ziarah-iraq",
+   "brand": "Panorama Nur Mecca",
+   "destinasi": "Iraq",
+   "tahap": "lagu",
+   "progress": 55,
+   "durasi": "1:55",
+   "live_url": "https://musik.ibas.biz.id/konsepfactory/ziarah-iraq/konsep/",
+   "updated": "2026-11-26"
+  },
+  {
+   "slug": "grand-ziarah-8kota",
+   "brand": "Panorama Nur Mecca",
+   "destinasi": "Turki — 8 kota",
+   "tahap": "live",
+   "progress": 100,
+   "durasi": "0:30 x5 + 2:30 + 0:20",
+   "live_url": "/grandziarah/",
+   "updated": "2026-11-23"
+  },
+  {
+   "slug": "grand-ziarah-serbia",
+   "brand": "Panorama Nur Mecca",
+   "destinasi": "Serbia",
+   "tahap": "live",
+   "progress": 100,
+   "durasi": "1:40",
+   "live_url": "/serbia/",
+   "updated": "2026-11-21"
+  },
+  {
+   "slug": "grand-ziarah-andalusia",
+   "brand": "Panorama Nur Mecca",
+   "destinasi": "Andalusia (Spanyol)",
+   "tahap": "live",
+   "progress": 100,
+   "durasi": "1:40",
+   "live_url": "/andalusia/",
+   "updated": "2026-11-21"
+  },
+  {
+   "slug": "grand-ziarah-maroko",
+   "brand": "Panorama Nur Mecca",
+   "destinasi": "Maroko",
+   "tahap": "live",
+   "progress": 100,
+   "durasi": "1:40",
+   "live_url": "/maroko/",
+   "updated": "2026-11-21"
+  },
+  {
+   "slug": "grand-ziarah-yordania",
+   "brand": "Panorama Nur Mecca",
+   "destinasi": "Yordania & Al-Aqsa",
+   "tahap": "live",
+   "progress": 100,
+   "durasi": "1:40",
+   "live_url": "/jordan/",
+   "updated": "2026-11-21"
+  },
+  {
+   "slug": "aqso-mesir",
+   "brand": "Panorama Nur Mecca",
+   "destinasi": "Al-Aqsa + Mesir",
+   "tahap": "live",
+   "progress": 100,
+   "durasi": "1:55",
+   "live_url": "/aqso/",
+   "updated": "2026-11-21"
+  },
+  {
+   "slug": "turkivideo",
+   "brand": "Panorama Nur Mecca",
+   "destinasi": "Turki",
+   "tahap": "live",
+   "progress": 100,
+   "durasi": "1:55",
+   "live_url": "/turkivideo/",
+   "updated": "2026-11-18"
+  },
+  {
+   "slug": "turki-song",
+   "brand": "Panorama Nur Mecca",
+   "destinasi": "Turki",
+   "tahap": "live",
+   "progress": 100,
+   "durasi": "1:55",
+   "live_url": "/turki/",
+   "updated": "2026-11-17"
+  },
+  {
+   "slug": "video-keluarga",
+   "brand": "Keluarga H. Hidayat",
+   "destinasi": "Custom",
+   "tahap": "live",
+   "progress": 100,
+   "durasi": "-",
+   "live_url": "/video2/",
+   "updated": "2026-11-17"
+  },
+  {
+   "slug": "kisah-ibu",
+   "brand": "Keluarga",
+   "destinasi": "Custom",
+   "tahap": "live",
+   "progress": 100,
+   "durasi": "0:60",
+   "live_url": "/ibu/",
+   "updated": "2026-11-18"
+  },
+  {
+   "slug": "hadiah-suami",
+   "brand": "Panorama Nur Mecca",
+   "destinasi": "Custom",
+   "tahap": "live",
+   "progress": 100,
+   "durasi": "0:60 (3 varian)",
+   "live_url": "/hadiahsuami/",
+   "updated": "2026-11-27"
+  },
+  {
+   "slug": "makkah",
+   "brand": "Panorama Nur Mecca",
+   "destinasi": "Makkah",
+   "tahap": "konsep",
+   "progress": 30,
+   "durasi": "1:55",
+   "live_url": "",
+   "updated": "2026-11-18"
+  },
+  {
+   "slug": "madinah",
+   "brand": "Panorama Nur Mecca",
+   "destinasi": "Madinah",
+   "tahap": "konsep",
+   "progress": 30,
+   "durasi": "1:55",
+   "live_url": "",
+   "updated": "2026-11-18"
+  },
+  {
+   "slug": "aqsa",
+   "brand": "Panorama Nur Mecca",
+   "destinasi": "Al-Aqsa",
+   "tahap": "konsep",
+   "progress": 55,
+   "durasi": "1:55",
+   "live_url": "",
+   "updated": "2026-11-24"
+  },
+  {
+   "slug": "grand-ziarah-mesir",
+   "brand": "Panorama Nur Mecca",
+   "destinasi": "Mesir - Kairo - Giza - Alexandria",
+   "tahap": "live",
+   "progress": 90,
+   "durasi": "1:57 full + 0:32 hero + 0:20 short",
+   "live_url": "/grandmesir/",
+   "updated": "2026-11-25"
+  },
+  {
+   "slug": "grand-ziarah-uzbekistan",
+   "brand": "Panorama Nur Mecca",
+   "destinasi": "Uzbekistan",
+   "tahap": "live",
+   "progress": 100,
+   "durasi": "1:40",
+   "live_url": "/uzbekistan/",
+   "updated": "2026-11-21"
+  },
+  {
+   "slug": "cappadocia",
+   "brand": "Panorama Nur Mecca",
+   "destinasi": "Turki",
+   "tahap": "live",
+   "progress": 100,
+   "durasi": "1:00",
+   "live_url": "/turki/cappadocia/",
+   "updated": "2026-11-20"
+  },
+  {
+   "slug": "jejak-peradaban",
+   "brand": "Panorama Nur Mecca",
+   "destinasi": "Turki — 8 kota",
+   "tahap": "live",
+   "progress": 100,
+   "durasi": "1:55 + 8×60dtk",
+   "live_url": "/turki/",
+   "updated": "2026-11-26"
+  },
+  {
+   "slug": "sanliurfa",
+   "brand": "Panorama Nur Mecca",
+   "destinasi": "Turki — Sanliurfa",
+   "tahap": "live",
+   "progress": 100,
+   "durasi": "1:05",
+   "live_url": "/turki/sanliurfa/",
+   "updated": "2026-11-20"
+  },
+  {
+   "slug": "istanbul",
+   "brand": "Panorama Nur Mecca",
+   "destinasi": "Turki — Istanbul",
+   "tahap": "live",
+   "progress": 100,
+   "durasi": "1:00",
+   "live_url": "/turki/istanbul/",
+   "updated": "2026-11-26"
+  },
+  {
+   "slug": "bursa",
+   "brand": "Panorama Nur Mecca",
+   "destinasi": "Turki — Bursa",
+   "tahap": "live",
+   "progress": 100,
+   "durasi": "1:00",
+   "live_url": "/turki/bursa/",
+   "updated": "2026-11-26"
+  },
+  {
+   "slug": "edirne",
+   "brand": "Panorama Nur Mecca",
+   "destinasi": "Turki — Edirne",
+   "tahap": "live",
+   "progress": 100,
+   "durasi": "1:00",
+   "live_url": "/turki/edirne/",
+   "updated": "2026-11-26"
+  },
+  {
+   "slug": "pamukkale",
+   "brand": "Panorama Nur Mecca",
+   "destinasi": "Turki — Pamukkale",
+   "tahap": "live",
+   "progress": 100,
+   "durasi": "1:00",
+   "live_url": "/turki/pamukkale/",
+   "updated": "2026-11-26"
+  },
+  {
+   "slug": "mardin",
+   "brand": "Panorama Nur Mecca",
+   "destinasi": "Turki — Mardin",
+   "tahap": "live",
+   "progress": 100,
+   "durasi": "1:00",
+   "live_url": "/turki/mardin/",
+   "updated": "2026-11-26"
+  },
+  {
+   "slug": "diyarbakir",
+   "brand": "Panorama Nur Mecca",
+   "destinasi": "Turki — Diyarbakir",
+   "tahap": "live",
+   "progress": 100,
+   "durasi": "1:00",
+   "live_url": "/turki/diyarbakir/",
+   "updated": "2026-11-26"
+  },
+  {
+   "slug": "demi-waktu",
+   "brand": "AI Music Lab",
+   "destinasi": "Muhasabah QS Al-Asr",
+   "tahap": "live",
+   "progress": 100,
+   "durasi": "2:40 x3 + cut 15/30 dtk",
+   "live_url": "/demiwaktu/",
+   "updated": "2026-11-26"
+  },
+  {
+   "slug": "fahira-mars",
+   "brand": "Fahira Arafah Utama Tour & Travel",
+   "destinasi": "Mars Brand + Video Branding Kemenhan RI",
+   "tahap": "live",
+   "progress": 100,
+   "durasi": "130 dtk full lyric + promo 30 + hook 15 + master mars 130",
+   "live_url": "/fahira/",
+   "updated": "2026-11-26"
+  },
+  {
+   "slug": "seri-pengorbanan-ayah",
+   "brand": "Panorama Nur Mecca",
+   "destinasi": "Custom",
+   "tahap": "live",
+   "progress": 100,
+   "durasi": "0:60 (3 varian)",
+   "live_url": "/kisahayah/",
+   "updated": "2026-11-27"
+  },
+  {
+   "slug": "seri-pengorbanan-ibu",
+   "brand": "Panorama Nur Mecca",
+   "destinasi": "Custom",
+   "tahap": "live",
+   "progress": 100,
+   "durasi": "0:60 (3 varian)",
+   "live_url": "/kisahibu/",
+   "updated": "2026-11-27"
+  },
+  {
+   "slug": "seri-pengorbanan-guru",
+   "brand": "Panorama Nur Mecca",
+   "destinasi": "Custom",
+   "tahap": "live",
+   "progress": 100,
+   "durasi": "0:60 (3 varian)",
+   "live_url": "/kisahguru/",
+   "updated": "2026-11-27"
+  }
+ ]
+}
